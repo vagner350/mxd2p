@@ -72,7 +72,8 @@ $card = function ($p) {
 
 if ($post) {
   $url = $base . '/blog/' . $post['slug'] . '/';
-  $title = ($post['titulo_seo'] ?? $post['titulo']) . ' | Blog MXD20';
+  $title = $post['titulo_seo'] ?? $post['titulo'];
+  foreach ([' | Blog MXD20', ' | MXD20'] as $suf) if (mb_strlen($title . $suf) <= 62) { $title .= $suf; break; } // título cabe no Google
   $desc = $post['descricao'] ?? mb_substr(trim(strip_tags($post['conteudo_html'])), 0, 155);
   $faq = array_values(array_filter((array)($post['faq'] ?? []), fn($f) => is_array($f) && count($f) >= 2));
   $ld = ld(['@context' => 'https://schema.org', '@type' => 'BlogPosting', 'headline' => $post['titulo'], 'description' => $desc, 'image' => [IMG_OG],

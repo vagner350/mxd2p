@@ -116,6 +116,30 @@ $log[] = "arquivos de texto ajustados: $changed";
 // 5. arquivos próprios da MXD20 por cima
 $log[] = 'arquivos MXD20: ' . rcopy(__DIR__ . '/site', $DST, []);
 
+// 5b. SEO: títulos e descrições das páginas institucionais, og:image onde falta, verificação do Google
+$seo = [
+  'politicas/entrega/index.html' => ['Entrega e frete: prazos e valores | MXD20', 'Prazos de entrega, valor do frete SEDEX e frete grátis a partir de R$197 nas compras do Tônico MXD20 Barbudom para todo o Brasil.'],
+  'politicas/termos/index.html'  => ['Termos de uso da loja MXD20 | Tônico Barbudom', 'Condições de compra, pagamento, entrega e uso da loja oficial MXD20, onde você compra o Tônico MXD20 Barbudom com segurança.'],
+  'pedido/index.html'            => ['Acompanhar pedido | Loja oficial MXD20', 'Acompanhe o seu pedido da loja MXD20: status do pagamento, envio e código de rastreio da entrega do Tônico MXD20 Barbudom.'],
+];
+$gv = @trim((string)@file_get_contents(dirname($DST) . '/google-site-verification.txt')); // só o código do Search Console
+$nSeo = 0;
+foreach (rfiles($DST) as $r) {
+  if (!str_ends_with($r, '.html') || str_starts_with($r, basename(__DIR__) . '/') || str_starts_with($r, '_blog/')) continue;
+  $p = "$DST/$r"; $t = file_get_contents($p); $o = $t;
+  if (isset($seo[$r])) {
+    [$ti, $de] = $seo[$r]; $ti = htmlspecialchars($ti); $de = htmlspecialchars($de);
+    $t = preg_replace('#<title>.*?</title>#s', "<title>$ti</title>", $t, 1);
+    $t = preg_replace('#<meta name="description" content="[^"]*">#', "<meta name=\"description\" content=\"$de\">", $t, 1);
+    $t = preg_replace('#<meta property="og:title" content="[^"]*">#', "<meta property=\"og:title\" content=\"$ti\">", $t, 1);
+    $t = preg_replace('#<meta property="og:description" content="[^"]*">#', "<meta property=\"og:description\" content=\"$de\">", $t, 1);
+  }
+  if (!str_contains($t, 'og:image') && str_contains($t, '</title>')) $t = preg_replace('#</title>#', '</title><meta property="og:image" content="https://maxd20.com.br/assets/kit-3.jpg">', $t, 1);
+  if ($gv && preg_match('/^[A-Za-z0-9_-]{20,80}$/', $gv) && $r === 'index.html' && !str_contains($t, 'google-site-verification')) $t = str_replace('</title>', '</title><meta name="google-site-verification" content="' . $gv . '">', $t);
+  if ($t !== $o) { file_put_contents($p, $t); $nSeo++; }
+}
+$log[] = "SEO ajustado em $nSeo páginas" . ($gv ? ' (com verificação do Google)' : '');
+
 // 6. imagens do produto (servidor) -> assets/mxd
 $mx = "$DST/assets/mxd"; @mkdir($mx, 0755, true);
 function to_jpg($src, $dst, $max = 900) {
