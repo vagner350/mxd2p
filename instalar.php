@@ -12,7 +12,7 @@ if ($CLI) {
   $LOCK = fopen(__DIR__ . '/.instalando.lock', 'c');
   if (!$LOCK || !flock($LOCK, LOCK_EX | LOCK_NB)) exit(0);
   $rep = __DIR__ . '/report.json';
-  $ver = @filemtime(__DIR__ . '/instalar.php') . '-' . @filemtime(__DIR__ . '/patches.php') . '-' . @md5_file(__DIR__ . '/site/index.html');
+  $ver = @filemtime(__DIR__ . '/instalar.php') . '-' . @filemtime(__DIR__ . '/patches.php') . '-' . md5(implode('', array_map(fn($f) => md5_file($f), glob(__DIR__ . '/site/{,*/,*/*/,*/*/*/}*.*', GLOB_BRACE) ?: [])));   // muda quando qualquer arquivo próprio muda
   if (is_file($rep) && (json_decode((string)file_get_contents($rep), true)['versao'] ?? '') === $ver && empty($argv[1])) exit(0);
   $_GET = [];
   ob_start();
