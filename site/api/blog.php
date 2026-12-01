@@ -53,6 +53,10 @@ function insere_cta($html) {
 
 $todos = posts_all();
 $base = SITE;
+if (!empty($_GET['meta'])) {   // lista leve para a busca da loja
+  header('Content-Type: application/json; charset=utf-8'); header('Cache-Control: public, max-age=600');
+  echo json_encode(array_values(array_map(fn($p) => ['slug' => $p['slug'], 'titulo' => $p['titulo'], 'descricao' => $p['descricao'] ?? ''], posts_all())), JSON_UNESCAPED_UNICODE); exit;
+}
 if (!empty($_GET['feed'])) {
   header('Content-Type: application/rss+xml; charset=utf-8'); header('Cache-Control: public, max-age=600');
   echo '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Blog MXD20</title><link>' . $base . '/blog/</link><description>Dicas de barba, cabelo e sobrancelha da MXD20</description><language>pt-BR</language>';

@@ -57,7 +57,8 @@ $log[] = 'limpo';
 // 2. copia a base da loja (sem vídeos e conteúdo exclusivo da Amazolé)
 $skip = ['*.mp4', 'assets/produtos', 'assets/ativos', '3ae52b52bb28debbda9b0e359b836af1.txt', 'assets/guia-30-dias-amazole.pdf', 'api/appmax-config.php', 'appmax-config.php',
   // conteúdo exclusivo da Amazolé (não vai para a MXD20)
-  'blog', '_tools', 'colageno', 'promocao', 'quiz', 'assets/quiz.js', 'api/promo_img.php', 'api/blog.json'];
+  'blog', '_tools', 'colageno', 'promocao', 'quiz', 'assets/quiz.js', 'api/promo_img.php', 'api/blog.json',
+  'rotina', 'ajuda', 'api/necessidade.php', 'api/necessidades.json', 'api/blog_meta.json'];
 $log[] = 'copiados: ' . rcopy($SRC, $DST, $skip);
 
 // 3. ajustes pontuais
@@ -122,6 +123,27 @@ $seo = [
   'politicas/termos/index.html'  => ['Termos de uso da loja MXD20 | Tônico Barbudom', 'Condições de compra, pagamento, entrega e uso da loja oficial MXD20, onde você compra o Tônico MXD20 Barbudom com segurança.'],
   'pedido/index.html'            => ['Acompanhar pedido | Loja oficial MXD20', 'Acompanhe o seu pedido da loja MXD20: status do pagamento, envio e código de rastreio da entrega do Tônico MXD20 Barbudom.'],
 ];
+// menu, menu do celular e busca: tira o que é da Amazolé (necessidades, rotina, ajuda, promoção, quiz)
+$limpa = [
+  '#\s*<a href="/\#necessidades"[^\n]*Por necessidade</a>#' => '',
+  '#<a href="/rotina/" \$\{active===\\"rotina\\"[^\n]*Monte sua rotina</a>#' => '<a href="/teste/">Qual kit é ideal?</a>',
+  '#<a href="/ajuda/" \$\{active===\\"ajuda\\"[^\n]*>Ajuda</a>#' => '<a href="/#duvidas">Dúvidas</a>',
+  '#Ex\.: axila, virilha, kit#' => 'Ex.: barba, cabelo, kit',
+  '#\["Axila", "Virilha", "Melasma", "Colágeno", "Kit", "Sérum íntimo", "Joelho"\]#u' => '["Barba", "Cabelo", "Sobrancelha", "Kit", "Tônico"]',
+  '#\n\s*<p class="busca-h">Comprar por necessidade</p>[^\n]*#' => '',
+  '#/\^esfoliante clareador\|\^promo/i#' => '/t[oô]nico|kit/i',
+  '#Tente "axila", "virilha" ou#' => 'Tente "barba", "kit" ou',
+  '#fetch\("/api/necessidades\.json"\)\.then\(r => r\.json\(\)\)\.catch\(\(\) => \[\]\)#' => 'Promise.resolve([])',
+  '#fetch\("/api/blog_meta\.json"\)#' => 'fetch("/blog/?meta=1")',
+  '#<a href="/promocao/">Promoção</a>#' => '',
+  '#\n\s*<p class="busca-h">Por necessidade</p><div class="mm-sub" id="mmNec"></div>#' => '',
+  '#<a href="/rotina/">Monte sua rotina</a><a href="/quiz/">Qual kit escolher\? \(quiz\)</a>#' => '<a href="/teste/">Qual kit é ideal para mim?</a>',
+  '#<a href="/ajuda/">Central de ajuda</a>#' => '<a href="/#duvidas">Dúvidas frequentes</a>',
+  '#\n\s*fetch\("/api/necessidades\.json"\)\.then\(r => r\.json\(\)\)\.then\(l => \{ \$\("\#mmNec"\)[^\n]*#' => '',
+];
+$pj = "$DST/assets/loja.js";
+if (is_file($pj)) { $t = file_get_contents($pj); $nl = 0; foreach ($limpa as $re => $to) { $t = preg_replace($re, $to, $t, -1, $c); if (!$c) $log[] = "limpeza do menu não achou: $re"; $nl += $c; } file_put_contents($pj, $t); $log[] = "menu/busca: $nl trocas"; }
+
 $gv = @trim((string)@file_get_contents(dirname($DST) . '/google-site-verification.txt')); // só o código do Search Console
 $nSeo = 0;
 foreach (rfiles($DST) as $r) {
