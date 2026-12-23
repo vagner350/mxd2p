@@ -2451,7 +2451,7 @@
   "categoria": "Barba",
   "slug": "barba-e-paternidade-rotina-em-2-minutos-para-pais-ocupados",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 288,
@@ -2460,7 +2460,7 @@
   "categoria": "Cabelo",
   "slug": "calvicie-tem-cura-o-que-da-para-fazer-hoje-sem-promessas",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 289,
@@ -2469,7 +2469,7 @@
   "categoria": "Cabelo",
   "slug": "como-lidar-com-a-ansiedade-de-ver-o-cabelo-cair",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 290,
@@ -2478,7 +2478,7 @@
   "categoria": "Cabelo",
   "slug": "assumir-a-careca-ou-tratar-como-decidir-com-calma",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 291,
@@ -2487,7 +2487,7 @@
   "categoria": "Cabelo",
   "slug": "cabelo-e-autoestima-masculina-conversa-franca",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 292,
@@ -2496,7 +2496,7 @@
   "categoria": "Cabelo",
   "slug": "curiosidades-sobre-o-cabelo-humano",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 293,
@@ -2505,7 +2505,7 @@
   "categoria": "Cabelo",
   "slug": "cabelo-no-verao-como-cuidar-no-calor-praia-e-piscina",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 294,
@@ -2514,7 +2514,7 @@
   "categoria": "Cabelo",
   "slug": "cabelo-para-as-festas-de-fim-de-ano-dicas-rapidas",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 295,
@@ -2523,7 +2523,7 @@
   "categoria": "Cabelo",
   "slug": "cortes-de-cabelo-masculino-que-estao-em-alta",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 296,
@@ -2532,7 +2532,7 @@
   "categoria": "Cabelo",
   "slug": "cabelo-e-foto-como-esconder-falhas-em-selfies",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 297,
@@ -2541,7 +2541,7 @@
   "categoria": "Cabelo",
   "slug": "cabelo-e-namoro-o-que-parceiras-costumam-reparar",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 298,
@@ -2550,7 +2550,7 @@
   "categoria": "Sobrancelha",
   "slug": "sobrancelha-masculina-as-mais-pedidas-no-barbeiro",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 299,
@@ -2559,7 +2559,7 @@
   "categoria": "Sobrancelha",
   "slug": "o-que-sua-sobrancelha-diz-sobre-sua-expressao",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 300,
@@ -2568,7 +2568,7 @@
   "categoria": "Sobrancelha",
   "slug": "sobrancelha-em-foto-como-ela-muda-o-seu-rosto",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 301,
@@ -2577,7 +2577,7 @@
   "categoria": "Sobrancelha",
   "slug": "curiosidades-sobre-sobrancelhas-que-pouca-gente-sabe",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 302,
@@ -2586,7 +2586,7 @@
   "categoria": "Sobrancelha",
   "slug": "antes-e-depois-da-sobrancelha-como-acompanhar-a-evolucao",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 303,
@@ -2595,7 +2595,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "desafio-de-21-dias-crie-o-habito-do-tonico",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 304,
@@ -2604,7 +2604,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "cuidados-masculinos-o-que-mudou-nos-ultimos-anos",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 305,
@@ -2613,7 +2613,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "lista-de-metas-de-cuidado-para-o-ano-novo",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 306,
@@ -2622,7 +2622,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "rotina-de-cuidados-para-casais-dividindo-o-banheiro",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 307,
@@ -2631,7 +2631,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "cuidado-pessoal-masculino-e-saude-mental",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 308,
@@ -2640,7 +2640,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "perguntas-frequentes-sobre-o-tonico-mxd20-barbudom",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 309,
@@ -2649,7 +2649,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "tonico-mxd20-barbudom-como-usar-passo-a-passo",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 310,
@@ -2658,7 +2658,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "kit-1-2-ou-3-frascos-quanto-tempo-de-rotina-cada-um-rende",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 311,
@@ -2667,7 +2667,7 @@
   "categoria": "Mitos e verdades",
   "slug": "10-mitos-sobre-barba-que-voce-provavelmente-acredita",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 312,
@@ -2676,7 +2676,7 @@
   "categoria": "Mitos e verdades",
   "slug": "10-mitos-sobre-queda-de-cabelo-que-precisam-acabar",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 313,
@@ -2685,7 +2685,7 @@
   "categoria": "Mitos e verdades",
   "slug": "mitos-que-a-familia-conta-sobre-cabelo-e-barba",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 314,
@@ -2694,7 +2694,7 @@
   "categoria": "Mitos e verdades",
   "slug": "verdade-ou-mito-8-frases-sobre-sobrancelha",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 315,
@@ -2703,7 +2703,7 @@
   "categoria": "Mitos e verdades",
   "slug": "promessa-milagrosa-para-barba-como-identificar",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 316,
@@ -2712,7 +2712,7 @@
   "categoria": "Estilo",
   "slug": "estilos-de-barba-classicos-que-nunca-saem-de-moda",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 317,
@@ -2721,7 +2721,7 @@
   "categoria": "Estilo",
   "slug": "barba-de-gala-os-estilos-mais-pedidos-nas-barbearias",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 318,
@@ -2730,7 +2730,7 @@
   "categoria": "Estilo",
   "slug": "barba-por-profissao-estilos-para-cada-rotina",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 319,
@@ -2739,7 +2739,7 @@
   "categoria": "Estilo",
   "slug": "barba-aos-20-30-40-e-50-estilos-para-cada-fase",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 320,
@@ -2748,7 +2748,7 @@
   "categoria": "Estilo",
   "slug": "visual-de-fim-de-ano-barba-cabelo-e-sobrancelha-alinhados",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 321,
@@ -2757,7 +2757,7 @@
   "categoria": "Estilo",
   "slug": "mudanca-de-visual-como-passar-da-cara-limpa-para-a-barba",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 322,
@@ -2766,7 +2766,7 @@
   "categoria": "Estilo",
   "slug": "barba-e-tatuagem-como-combinar-estilos",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 323,
@@ -2775,7 +2775,7 @@
   "categoria": "Estilo",
   "slug": "barba-e-oculos-escuros-estilos-para-o-verao",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 324,
@@ -2784,7 +2784,7 @@
   "categoria": "Estilo",
   "slug": "barba-e-bone-combinacoes-que-funcionam",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 325,
@@ -2793,7 +2793,7 @@
   "categoria": "Estilo",
   "slug": "barba-e-cabelo-grisalho-o-estilo-grisalho-elegante",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 326,
@@ -2802,7 +2802,7 @@
   "categoria": "Estilo",
   "slug": "barba-e-cabelo-longo-como-equilibrar-o-volume",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 327,
@@ -2811,7 +2811,7 @@
   "categoria": "Estilo",
   "slug": "barba-e-cabelo-cacheado-visual-que-da-certo",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 328,
@@ -2820,7 +2820,7 @@
   "categoria": "Estilo",
   "slug": "barba-e-formatura-como-chegar-no-ponto-certo",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 329,
@@ -2829,6 +2829,6 @@
   "categoria": "Estilo",
   "slug": "barba-hipster-classica-ou-moderna-qual-e-a-sua",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  }
 ]
