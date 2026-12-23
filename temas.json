@@ -2073,7 +2073,7 @@
   "categoria": "Mitos e verdades",
   "slug": "homem-calvo-tem-mais-testosterona-mito-ou-verdade",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 246,
@@ -2082,7 +2082,7 @@
   "categoria": "Mitos e verdades",
   "slug": "usar-gel-causa-queda-de-cabelo-mito",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 247,
@@ -2091,7 +2091,7 @@
   "categoria": "Mitos e verdades",
   "slug": "cabelo-puxa-a-mae-heranca-da-calvicie-explicada",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 248,
@@ -2100,7 +2100,7 @@
   "categoria": "Mitos e verdades",
   "slug": "pentear-muito-faz-o-cabelo-cair-mito-ou-verdade",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 249,
@@ -2109,7 +2109,7 @@
   "categoria": "Mitos e verdades",
   "slug": "tirar-a-sobrancelha-faz-ela-crescer-mais-grossa",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 250,
@@ -2118,7 +2118,7 @@
   "categoria": "Mitos e verdades",
   "slug": "massagem-com-oleo-faz-nascer-barba-o-que-e-verdade",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 251,
@@ -2127,7 +2127,7 @@
   "categoria": "Mitos e verdades",
   "slug": "barba-cresce-mais-a-noite-mito-ou-verdade",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 252,
@@ -2136,7 +2136,7 @@
   "categoria": "Mitos e verdades",
   "slug": "chapeu-e-capacete-causam-calvicie-mito",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 253,
@@ -2145,7 +2145,7 @@
   "categoria": "Estilo",
   "slug": "estilos-de-barba-para-rosto-oval",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 254,
@@ -2154,7 +2154,7 @@
   "categoria": "Estilo",
   "slug": "estilos-de-barba-para-rosto-triangular",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 255,
@@ -2163,7 +2163,7 @@
   "categoria": "Estilo",
   "slug": "barba-para-careca-estilos-que-equilibram-o-rosto",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 256,
@@ -2172,7 +2172,7 @@
   "categoria": "Estilo",
   "slug": "barba-e-cabelo-raspado-combinacao-que-da-certo",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 257,
@@ -2181,7 +2181,7 @@
   "categoria": "Estilo",
   "slug": "barba-curta-degrade-como-pedir-no-barbeiro",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 258,
@@ -2190,7 +2190,7 @@
   "categoria": "Estilo",
   "slug": "barba-media-o-comprimento-mais-versatil",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 259,
@@ -2199,7 +2199,7 @@
   "categoria": "Estilo",
   "slug": "barba-e-sobrancelha-como-equilibrar-o-rosto-masculino",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 260,
@@ -2208,7 +2208,7 @@
   "categoria": "Estilo",
   "slug": "como-pedir-o-corte-de-barba-certo-para-o-barbeiro",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 261,
@@ -2217,7 +2217,7 @@
   "categoria": "Estilo",
   "slug": "barba-e-roupa-social-estilos-que-combinam",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 262,
@@ -2226,7 +2226,7 @@
   "categoria": "Estilo",
   "slug": "barba-para-homem-baixo-ou-alto-muda-alguma-coisa",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 263,
@@ -2235,7 +2235,7 @@
   "categoria": "Estilo",
   "slug": "barba-e-rosto-com-papada-cortes-que-afinam",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 264,
@@ -2244,7 +2244,7 @@
   "categoria": "Estilo",
   "slug": "barba-para-quem-tem-queixo-curto",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 265,
@@ -2253,7 +2253,7 @@
   "categoria": "Barba",
   "slug": "desafio-30-dias-sem-raspar-como-participar-e-o-que-esperar",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 266,
@@ -2262,7 +2262,7 @@
   "categoria": "Barba",
   "slug": "10-frases-que-todo-homem-de-barba-ja-ouviu",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 267,
@@ -2271,7 +2271,7 @@
   "categoria": "Barba",
   "slug": "novembro-sem-lamina-de-onde-vem-a-ideia-de-deixar-a-barba",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 268,
@@ -2280,7 +2280,7 @@
   "categoria": "Barba",
   "slug": "a-barba-ao-longo-da-historia-de-simbolo-a-estilo",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 269,
@@ -2289,7 +2289,7 @@
   "categoria": "Barba",
   "slug": "barba-e-personalidade-o-que-seu-estilo-comunica",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 270,
@@ -2298,7 +2298,7 @@
   "categoria": "Barba",
   "slug": "diario-da-barba-o-que-anotar-para-nao-desistir",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 271,
@@ -2307,7 +2307,7 @@
   "categoria": "Barba",
   "slug": "barba-no-verao-brasileiro-guia-de-sobrevivencia",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 272,
@@ -2316,7 +2316,7 @@
   "categoria": "Barba",
   "slug": "barba-no-natal-como-deixar-no-ponto-para-as-fotos-de-fim-de-ano",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 273,
@@ -2325,7 +2325,7 @@
   "categoria": "Barba",
   "slug": "barba-para-o-reveillon-estilo-para-comecar-o-ano",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 274,
@@ -2334,7 +2334,7 @@
   "categoria": "Barba",
   "slug": "barba-no-carnaval-como-cuidar-no-calor-e-na-festa",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 275,
@@ -2343,7 +2343,7 @@
   "categoria": "Barba",
   "slug": "presente-de-dia-dos-pais-para-quem-tem-barba",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 276,
@@ -2352,7 +2352,7 @@
   "categoria": "Barba",
   "slug": "pai-e-filho-de-barba-como-passar-o-cuidado-adiante",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 277,
@@ -2361,7 +2361,7 @@
   "categoria": "Barba",
   "slug": "barba-e-primeiro-encontro-detalhes-que-fazem-diferenca",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 278,
@@ -2370,7 +2370,7 @@
   "categoria": "Barba",
   "slug": "barba-e-entrevista-de-emprego-como-se-apresentar-bem",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 279,
@@ -2379,7 +2379,7 @@
   "categoria": "Barba",
   "slug": "o-que-os-barbeiros-gostariam-que-voce-soubesse",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 280,
@@ -2388,7 +2388,7 @@
   "categoria": "Barba",
   "slug": "perguntas-que-todo-iniciante-de-barba-tem-vergonha-de-fazer",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 281,
@@ -2397,7 +2397,7 @@
   "categoria": "Barba",
   "slug": "curiosidades-sobre-os-pelos-da-barba-que-voce-nao-sabia",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 282,
@@ -2406,7 +2406,7 @@
   "categoria": "Barba",
   "slug": "teste-rapido-sua-barba-esta-pronta-para-o-primeiro-corte",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 283,
@@ -2415,7 +2415,7 @@
   "categoria": "Barba",
   "slug": "barba-e-futebol-estilos-que-viram-moda-nos-estadios",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 284,
@@ -2424,7 +2424,7 @@
   "categoria": "Barba",
   "slug": "barba-e-trabalho-bracal-cuidados-para-quem-pega-no-pesado",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 285,
@@ -2433,7 +2433,7 @@
   "categoria": "Barba",
   "slug": "barba-e-motociclista-estilo-e-cuidados-na-estrada",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 286,
@@ -2442,7 +2442,7 @@
   "categoria": "Barba",
   "slug": "barba-e-academia-suor-toalha-e-cuidado",
   "tipo": "engajamento",
-  "usado": false
+  "usado": true
  },
  {
   "n": 287,
