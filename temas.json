@@ -1803,7 +1803,7 @@
   "categoria": "Cabelo",
   "slug": "cabelo-masculino-cacheado-rotina-simples",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 216,
@@ -1812,7 +1812,7 @@
   "categoria": "Cabelo",
   "slug": "cabelo-crespo-masculino-hidratacao-e-corte",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 217,
@@ -1821,7 +1821,7 @@
   "categoria": "Cabelo",
   "slug": "maquina-zero-com-falhas-como-deixar-uniforme",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 218,
@@ -1830,7 +1830,7 @@
   "categoria": "Cabelo",
   "slug": "couro-cabeludo-descamando-causas-e-cuidados",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 219,
@@ -1839,7 +1839,7 @@
   "categoria": "Sobrancelha",
   "slug": "sobrancelha-falhada-masculina-como-preencher-naturalmente",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 220,
@@ -1848,7 +1848,7 @@
   "categoria": "Sobrancelha",
   "slug": "como-fazer-a-sobrancelha-crescer-mais-rapido",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 221,
@@ -1857,7 +1857,7 @@
   "categoria": "Sobrancelha",
   "slug": "sobrancelha-rala-no-fim-por-que-a-cauda-afina",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 222,
@@ -1866,7 +1866,7 @@
   "categoria": "Sobrancelha",
   "slug": "sobrancelha-masculina-aparar-tirar-ou-deixar",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 223,
@@ -1875,7 +1875,7 @@
   "categoria": "Sobrancelha",
   "slug": "sobrancelha-caindo-quando-e-normal-e-quando-investigar",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 224,
@@ -1884,7 +1884,7 @@
   "categoria": "Sobrancelha",
   "slug": "oleo-de-ricino-na-sobrancelha-como-aplicar",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 225,
@@ -1893,7 +1893,7 @@
   "categoria": "Sobrancelha",
   "slug": "sobrancelha-com-corte-risco-moda-e-cuidados",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 226,
@@ -1902,7 +1902,7 @@
   "categoria": "Sobrancelha",
   "slug": "sobrancelha-desalinhada-como-pentear-e-fixar",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 227,
@@ -1911,7 +1911,7 @@
   "categoria": "Sobrancelha",
   "slug": "sobrancelha-e-caspa-descamacao-nos-pelos",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 228,
@@ -1920,7 +1920,7 @@
   "categoria": "Sobrancelha",
   "slug": "sobrancelha-branca-por-que-aparece",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 229,
@@ -1929,7 +1929,7 @@
   "categoria": "Sobrancelha",
   "slug": "micropigmentacao-masculina-o-que-saber-antes",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 230,
@@ -1938,7 +1938,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "rotina-de-cuidados-masculinos-o-basico-em-5-minutos",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 231,
@@ -1947,7 +1947,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "skincare-masculino-para-quem-tem-barba",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 232,
@@ -1956,7 +1956,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "esfoliacao-no-rosto-com-barba-como-fazer",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 233,
@@ -1965,7 +1965,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "protetor-solar-com-barba-como-aplicar",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 234,
@@ -1974,7 +1974,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "hidratante-facial-com-barba-pode-passar",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 235,
@@ -1983,7 +1983,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "pos-barba-o-que-passar-depois-de-raspar",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 236,
@@ -1992,7 +1992,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "lamina-barbeador-eletrico-ou-maquina-qual-irrita-menos",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 237,
@@ -2001,7 +2001,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "como-fazer-a-barba-sem-irritar-a-pele",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 238,
@@ -2010,7 +2010,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "rotina-de-manha-para-barba-e-cabelo-antes-do-trabalho",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 239,
@@ -2019,7 +2019,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "como-guardar-e-conservar-o-tonico-capilar",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 240,
@@ -2028,7 +2028,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "esqueci-de-passar-o-tonico-o-que-fazer",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 241,
@@ -2037,7 +2037,7 @@
   "categoria": "Rotina e cuidados",
   "slug": "tonico-capilar-quanto-tempo-dura-um-frasco",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 242,
@@ -2046,7 +2046,7 @@
   "categoria": "Mitos e verdades",
   "slug": "cortar-a-barba-na-lua-cheia-faz-crescer-mais-mito",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 243,
@@ -2055,7 +2055,7 @@
   "categoria": "Mitos e verdades",
   "slug": "barba-esquenta-o-rosto-no-calor-mito-ou-verdade",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 244,
@@ -2064,7 +2064,7 @@
   "categoria": "Mitos e verdades",
   "slug": "barba-tem-mais-bacterias-que-privada-o-que-e-exagero",
   "tipo": "busca",
-  "usado": false
+  "usado": true
  },
  {
   "n": 245,
